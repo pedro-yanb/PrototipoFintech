@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Fintech</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=42dot+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="min-h-screen bg-fundo font-sans text-texto">
+  <div class="flex min-h-screen flex-col pb-20 lg:flex-row lg:pb-0">
+
+    <!-- Menu lateral (vira barra inferior no celular) -->
+    <nav aria-label="Menu principal"
+         class="fixed inset-x-0 bottom-0 z-20 flex items-center justify-around bg-[#4a4a4a] px-2 py-2
+                lg:sticky lg:top-0 lg:h-screen lg:w-28 lg:shrink-0 lg:flex-col lg:justify-start lg:gap-5 lg:bg-painel/30 lg:px-4 lg:py-8">
+      <a href="#" class="menu-item hidden lg:mb-7 lg:flex lg:h-10" aria-label="Abrir menu">
+        <img src="assets/icons/menu.svg" alt="" width="40" height="40">
+      </a>
+      <a href="#" class="menu-item bg-painel/50" aria-label="Home" aria-current="page">
+        <img src="assets/icons/home.svg" alt="" width="40" height="40">
+      </a>
+      <a href="#" class="menu-item" aria-label="Investimentos">
+        <img src="assets/icons/grafico.svg" alt="" width="40" height="40">
+      </a>
+      <a href="#" class="menu-item" aria-label="Mensagens">
+        <img src="assets/icons/chat.svg" alt="" width="40" height="40">
+      </a>
+      <a href="#" class="menu-item" aria-label="Assistente virtual">
+        <img src="assets/icons/robo.svg" alt="" width="40" height="40">
+      </a>
+      <a href="#" class="menu-item lg:mt-auto" aria-label="Configurações">
+        <img src="assets/icons/config.svg" alt="" width="40" height="40">
+      </a>
+      <a href="#" class="menu-item" aria-label="Perfil">
+        <img src="assets/icons/perfil.svg" alt="" width="40" height="40">
+      </a>
+    </nav>
+
+    <!-- Conteúdo principal -->
+    <main class="mx-3 mt-3 flex flex-col gap-4 rounded-[28px] lg:flex-1 bg-painel px-3 pt-6 pb-6
+                 sm:mx-6 sm:px-5 lg:mx-8 lg:mt-0 lg:max-w-[816px] lg:rounded-[50px] lg:pt-8">
+
+      <h1 class="ml-1 w-fit border-b-2 border-cinza text-3xl leading-tight sm:ml-5 lg:text-4xl">Home</h1>
+
+      <!-- Saldo e contas conectadas -->
+      <section class="cartao grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-0 sm:p-0" aria-label="Resumo da conta">
+        <div class="flex items-end justify-between border-b-2 border-borda/60 pb-3 sm:my-4 sm:ml-5 sm:border-r-2 sm:pr-5">
+          <div>
+            <h2 class="text-lg sm:text-2xl">Saldo</h2>
+            <p class="text-3xl font-bold tracking-tight lg:text-4xl">R$ 4.752</p>
+          </div>
+          <a href="#" class="botao-circular" aria-label="Ver saldo">
+            <img src="assets/icons/chevron-direita.svg" alt="" width="12" height="22">
+          </a>
+        </div>
+
+        <div class="flex items-end justify-between border-b-2 border-borda/60 pb-3 sm:my-4 sm:mr-5 sm:border-r-2 sm:pl-4 sm:pr-5">
+          <div>
+            <h2 class="text-lg sm:text-2xl">Contas conectadas</h2>
+            <div class="mt-1 flex items-center">
+              <img src="assets/icons/contas.svg" alt="" width="26" height="26" class="mr-2">
+              <img src="assets/img/banco-1.png" alt="Banco do Brasil" width="47" height="34" class="relative z-[4]">
+              <img src="assets/img/banco-2.png" alt="Itaú" width="48" height="34" class="relative z-[3] -ml-5">
+              <img src="assets/img/banco-3.png" alt="Banco conectado" width="48" height="34" class="relative z-[2] -ml-5">
+              <img src="assets/img/banco-4.png" alt="XP Investimentos" width="47" height="34" class="relative z-[1] -ml-5">
+            </div>
+          </div>
+          <a href="#" class="botao-circular" aria-label="Ver contas conectadas">
+            <img src="assets/icons/chevron-direita.svg" alt="" width="12" height="22">
+          </a>
+        </div>
+      </section>
+
+      <!-- Meus investimentos -->
+      <section class="cartao" aria-labelledby="titulo-investimentos">
+        <div class="flex items-center justify-between">
+          <h2 id="titulo-investimentos" class="cartao-titulo flex items-center gap-2">
+            Meus investimentos
+            <img src="assets/icons/tendencia.svg" alt="" width="20" height="20">
+          </h2>
+          <a href="#" class="link-detalhar">Detalhar</a>
+        </div>
+        <div class="mt-4 grid grid-cols-[auto_1fr_auto] items-center gap-x-3 text-lg sm:grid-cols-[30px_1fr_150px_190px] sm:pl-4 sm:text-2xl">
+          <span class="size-4 bg-black sm:size-5" aria-hidden="true"></span>
+          <span>Total</span>
+          <span class="justify-self-end sm:justify-self-start">R$ 90.721</span>
+          <span class="col-span-3 text-right text-positivo sm:col-span-1 sm:text-left">+R$5.819(26%)</span>
+        </div>
+      </section>
+
+      <!-- Ações em alta -->
+      <section class="cartao" aria-labelledby="titulo-acoes">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <h2 id="titulo-acoes" class="cartao-titulo">Ações em alta</h2>
+          <div class="flex items-center gap-4 sm:gap-8">
+            <button type="button" class="flex h-11 items-center gap-3 rounded-[13px] border border-cinza bg-white px-4 text-base sm:h-[51px] sm:w-[200px] sm:justify-between sm:px-5 sm:text-xl">
+              <img src="assets/icons/calendario.svg" alt="" width="24" height="26">
+              <span>30 dias</span>
+              <img src="assets/icons/chevron-baixo.svg" alt="" width="12" height="9">
+            </button>
+            <a href="#" class="link-detalhar">Detalhar</a>
+          </div>
+        </div>
+
+        <table class="mt-5 w-full text-left">
+          <thead>
+            <tr class="border-b-[3px] border-[#b3b3b3] text-sm text-texto sm:text-xl">
+              <th scope="col" class="w-12 sm:w-[67px]"><span class="sr-only">Logo</span></th>
+              <th scope="col" class="pb-1 font-normal">Nome</th>
+              <th scope="col" class="pb-1 font-normal">Preço</th>
+              <th scope="col" class="pb-1 font-normal">Var.</th>
+              <th scope="col" class="hidden w-8 sm:table-cell"><span class="sr-only">Ver</span></th>
+            </tr>
+          </thead>
+          <tbody class="text-sm sm:text-2xl">
+            <tr>
+              <td class="py-2"><img src="assets/img/petrobras.png" alt="" width="53" height="49" class="size-10 sm:h-[49px] sm:w-[53px]"></td>
+              <td>PETROBRAS <span class="whitespace-nowrap">(PETR4)</span></td>
+              <td class="whitespace-nowrap">R$ 56,07</td>
+              <td class="whitespace-nowrap text-positivo">+14,75% <span class="hidden md:inline">&nbsp;(30D)</span></td>
+              <td class="hidden sm:table-cell"><a href="#" aria-label="Detalhes PETR4"><img src="assets/icons/seta-pequena.svg" alt="" width="10" height="10" class="ml-auto"></a></td>
+            </tr>
+            <tr>
+              <td class="py-2"><img src="assets/img/itausa.png" alt="" width="53" height="49" class="size-10 sm:h-[49px] sm:w-[53px]"></td>
+              <td>ITAUSA <span class="whitespace-nowrap">(ITSA4)</span></td>
+              <td class="whitespace-nowrap">R$ 16,28</td>
+              <td class="whitespace-nowrap text-positivo">+15,02% <span class="hidden md:inline">&nbsp;(30D)</span></td>
+              <td class="hidden sm:table-cell"><a href="#" aria-label="Detalhes ITSA4"><img src="assets/icons/seta-pequena.svg" alt="" width="10" height="10" class="ml-auto"></a></td>
+            </tr>
+            <tr>
+              <td class="py-2"><img src="assets/img/vale.png" alt="" width="53" height="49" class="size-10 sm:h-[49px] sm:w-[53px]"></td>
+              <td>VALE <span class="whitespace-nowrap">(VALE3)</span></td>
+              <td class="whitespace-nowrap">R$ 67,00</td>
+              <td class="whitespace-nowrap text-positivo">+4,07% <span class="hidden md:inline">&nbsp;&nbsp;&nbsp;(30D)</span></td>
+              <td class="hidden sm:table-cell"><a href="#" aria-label="Detalhes VALE3"><img src="assets/icons/seta-pequena.svg" alt="" width="10" height="10" class="ml-auto"></a></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Principais notícias -->
+      <section class="cartao" aria-labelledby="titulo-noticias">
+        <div class="flex items-center justify-between">
+          <h2 id="titulo-noticias" class="cartao-titulo">Principais notícias</h2>
+          <a href="#" class="link-detalhar">Detalhar</a>
+        </div>
+
+        <div class="mt-4 flex items-center gap-3 sm:gap-4">
+          <button type="button" class="hidden shrink-0 p-1 sm:block" aria-label="Notícias anteriores">
+            <img src="assets/icons/carrossel-esquerda.svg" alt="" width="20" height="30" class="rotate-180">
+          </button>
+
+          <ul class="flex flex-1 snap-x snap-mandatory gap-4 overflow-x-auto pb-2 sm:justify-between sm:gap-5">
+            <li class="w-[199px] shrink-0 snap-start">
+              <a href="#" class="block transition hover:-translate-y-1">
+                <img src="assets/img/noticia-fundos.png" alt="Painel da bolsa de valores" width="199" height="95"
+                     class="h-[95px] w-full rounded-t-[10px] border border-black object-cover">
+                <p class="h-[125px] rounded-b-[10px] border border-t-0 border-black bg-painel px-3 pt-1.5 text-base leading-6 sm:text-xl">
+                  Fundos de investimento renderam até 3% ao mês em 2026
+                </p>
+              </a>
+            </li>
+            <li class="w-[199px] shrink-0 snap-start">
+              <a href="#" class="block transition hover:-translate-y-1">
+                <img src="assets/img/noticia-petroleo.png" alt="Barris de petróleo e gráfico em alta" width="199" height="95"
+                     class="h-[95px] w-full rounded-t-[10px] border border-black bg-painel object-cover">
+                <p class="h-[125px] rounded-b-[10px] border border-t-0 border-black bg-painel px-3 pt-1.5 text-base leading-6 sm:text-xl">
+                  Petróleo avança com escalada na Arábia Saudita e pressão sobre mercados
+                </p>
+              </a>
+            </li>
+            <li class="w-[199px] shrink-0 snap-start">
+              <a href="#" class="block transition hover:-translate-y-1">
+                <img src="assets/img/noticia-ibovespa.png" alt="Placa do Ibovespa com setas para cima" width="199" height="95"
+                     class="h-[95px] w-full rounded-t-[10px] border border-black object-cover object-top">
+                <p class="h-[125px] rounded-b-[10px] border border-t-0 border-black bg-painel px-3 pt-1.5 text-base leading-6 sm:text-xl">
+                  Ibovespa bate novo recorde e ultrapassa os 209 mil pontos
+                </p>
+              </a>
+            </li>
+          </ul>
+
+          <button type="button" class="hidden shrink-0 p-1 sm:block" aria-label="Próximas notícias">
+            <img src="assets/icons/carrossel-direita.svg" alt="" width="20" height="30">
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Painel do chatbot -->
+    <aside aria-label="Chatbot"
+           class="relative m-3 flex flex-col rounded-[15px] bg-painel/30 px-4 pt-10 pb-4 sm:mx-6
+                  lg:m-0 lg:sticky lg:top-0 lg:h-screen lg:w-[380px] lg:shrink-0 lg:rounded-none lg:rounded-l-[15px] lg:px-6 lg:pt-10 2xl:w-[456px]">
+      <button type="button" class="absolute top-2 right-4 flex h-[31px] w-[27px] items-center justify-center rounded-md bg-painel/60" aria-label="Recolher painel">
+        <img src="assets/icons/recolher.svg" alt="" width="24" height="16" class="h-[17px] w-[25px] -rotate-90">
+      </button>
+
+      <div class="flex min-h-[320px] flex-1 flex-col items-center rounded-[45px] bg-cinza px-4 pt-7">
+        <div class="flex h-11 w-full max-w-[322px] rounded-[33px] bg-cinza-escuro text-xl text-icone sm:text-2xl" role="tablist">
+          <button type="button" role="tab" aria-selected="true" class="flex-1 rounded-[25px] bg-painel/50">Chat</button>
+          <button type="button" role="tab" aria-selected="false" class="flex-1">Assistente</button>
+        </div>
+      </div>
+
+      <form class="mt-5" action="#">
+        <div class="flex h-10 items-center gap-2 rounded-full border border-input pr-1 pl-5">
+          <label for="pergunta" class="sr-only">Pergunte ao chatbot</label>
+          <input id="pergunta" type="text" placeholder="Pergunte ao chatbot"
+                 class="min-w-0 flex-1 bg-transparent text-lg text-white placeholder:text-[#b3b3b3] focus:outline-none sm:text-xl">
+          <button type="button" class="flex size-[30px] shrink-0 items-center justify-center rounded-full bg-destaque" aria-label="Gravar áudio">
+            <img src="assets/icons/microfone.svg" alt="" width="20" height="20">
+          </button>
+          <button type="submit" class="flex size-[30px] shrink-0 items-center justify-center rounded-full bg-destaque" aria-label="Enviar">
+            <img src="assets/icons/enviar.svg" alt="" width="32" height="32" class="size-8">
+          </button>
+        </div>
+        <div class="mt-4 flex items-center gap-6 pl-6">
+          <button type="button" aria-label="Enviar imagem"><img src="assets/icons/imagem.svg" alt="" width="26" height="22"></button>
+          <button type="button" aria-label="Anexar arquivo"><img src="assets/icons/anexo.svg" alt="" width="23" height="22"></button>
+        </div>
+      </form>
+    </aside>
+  </div>
+</body>
+</html>
