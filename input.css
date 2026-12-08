@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+/* Identidade visual do Fintech (tokens extraídos do protótipo no Figma) */
+@theme {
+  --font-sans: "42dot Sans", ui-sans-serif, system-ui, sans-serif;
+
+  /* Cores */
+  --color-fundo: #2b2b2b;        /* fundo geral da aplicação */
+  --color-painel: #d9d9d9;       /* painel principal / cartões de notícia */
+  --color-texto: #303030;        /* texto padrão */
+  --color-icone: #1e1e1e;
+  --color-borda: #767676;        /* borda dos cartões */
+  --color-cinza: #757575;        /* área do chat / filtros */
+  --color-cinza-escuro: #5a5a5a; /* seletor Chat/Assistente */
+  --color-positivo: #007235;     /* variações positivas */
+  --color-destaque: #1c7fa9;     /* botões do chat e foco do teclado */
+  --color-input: #ceb5b5;        /* borda do campo do chat */
+  --color-barra: #4a4a4a;        /* barra de menu inferior no celular */
+  --color-linha: #b3b3b3;        /* linha do cabeçalho da tabela */
+
+  /* Arredondamentos padronizados (geram rounded-noticia, rounded-cartao etc.) */
+  --radius-noticia: 10px;        /* cartões de notícia */
+  --radius-cartao: 11px;         /* cartões das seções */
+  --radius-filtro: 13px;         /* filtro de período */
+  --radius-chat: 15px;           /* painel do chatbot */
+  --radius-aba: 25px;            /* aba ativa do seletor */
+  --radius-painel: 28px;         /* painel principal no celular */
+  --radius-seletor: 33px;        /* seletor Chat/Assistente */
+  --radius-conversa: 45px;       /* área da conversa */
+  --radius-painel-lg: 50px;      /* painel principal no desktop */
+}
+
+@layer components {
+  /* Cartão padrão das seções da Home */
+  .cartao {
+    @apply rounded-cartao border-2 border-borda bg-white p-4 sm:px-5 sm:py-3.5;
+  }
+
+  .cartao-titulo {
+    @apply text-lg font-bold text-texto sm:text-2xl;
+  }
+
+  /* Link "Detalhar": sublinha no mouse e no foco do teclado */
+  .link-detalhar {
+    @apply rounded-sm text-base text-black hover:underline focus-visible:underline
+           focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-destaque sm:text-xl;
+  }
+
+  /* Botão circular com seta (Saldo / Contas conectadas) */
+  .botao-circular {
+    @apply flex size-10 shrink-0 items-center justify-center rounded-full border border-black bg-painel/40
+           transition hover:bg-painel focus-visible:bg-painel
+           focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-destaque;
+  }
+
+  /* Itens do menu lateral: contorno branco no foco, visível sobre a barra escura */
+  .menu-item {
+    @apply flex size-12 items-center justify-center rounded-md transition
+           hover:bg-white/15 focus-visible:bg-white/15
+           focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white
+           lg:h-18 lg:w-20;
+  }
+
+  .menu-item img {
+    @apply size-7 lg:size-10;
+  }
+}
